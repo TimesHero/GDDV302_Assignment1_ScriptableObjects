@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a43336dc96047f113bb4934c27060d06, type: 3}
   m_Name: Card_Kirby
   m_EditorClassIdentifier: 
+  cardName: Kirby
   artwork: {fileID: 1300993045, guid: 1dc6cd38c79c931ac9277a2a529b06ce, type: 3}
   power: 5
   defense: 6
