@@ -1,0 +1,7 @@
+GDDV302 - Assignment 1: Scriptable Objects
+Alexander "AJ" Fraser
+
+CONTROLS:
+- Draw Card: Will display a card at random, updates the Title/Image/Power/Defense and plays the associated sound effect.
+- Play Sound: Will play the sound associated with the card currently being displayed
+- Switch Scene: Changes from SceneA/SceneB to the other. The screen buttons move from side to side as a visual queue showcasing the switch.
