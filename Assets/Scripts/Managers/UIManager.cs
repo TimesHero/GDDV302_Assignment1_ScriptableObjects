@@ -26,6 +26,7 @@ public class UIManager : MonoBehaviour
     public void ShowRandomCard()
     {
         var card = CardManager.Instance.GetRandomCard();
+        currentCard = card;
         titleText.text = card.cardName.ToString();
         artworkImage.sprite = card.artwork;
         powerText.text = card.power.ToString();
