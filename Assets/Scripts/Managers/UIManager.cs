@@ -2,10 +2,10 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-
 public class UIManager : MonoBehaviour
 {
     public static UIManager Instance { get; private set;}
+    private CardData currentCard;
 
     private void Awake()
     {
@@ -30,6 +30,15 @@ public class UIManager : MonoBehaviour
         artworkImage.sprite = card.artwork;
         powerText.text = card.power.ToString();
         defenseText.text = card.defense.ToString();
+        AudioManager.Instance.PlaySFX(card.sfx);
+    }
+
+    public void PlayCurrentCardSFX()
+    {
+        if (currentCard != null)
+        {
+            AudioManager.Instance.PlaySFX(currentCard.sfx);
+        }
     }
 
 }

@@ -16,3 +16,4 @@ MonoBehaviour:
   artwork: {fileID: 448265726, guid: 1dc6cd38c79c931ac9277a2a529b06ce, type: 3}
   power: 7
   defense: 8
+  sfx: {fileID: 8300000, guid: 7555af1cb34202c4aaddf4a5177adf97, type: 3}
